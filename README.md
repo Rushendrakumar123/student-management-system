@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System
 
 A simple Flask application for managing student records.
@@ -33,3 +34,6 @@ The Student Management System is a web application built using Flask and SQLAlch
     flask run
 
 
+=======
+# student-management-system
+>>>>>>> f02816619b2a3f50bf8ef27281f86320ca59a2f9
